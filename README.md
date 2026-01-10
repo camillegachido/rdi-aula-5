@@ -7,3 +7,5 @@ Contém o repositório de teste criado na aula do dia 09/01/2026
 ### teste do teste
 
 #### teste
+
+adiciona um novo texto
